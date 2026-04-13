@@ -1,2 +1,6 @@
-package org.example;public class ClaraClasse {
+package org.example;
+
+public class ClaraClasse {
+
+    int n;
 }
